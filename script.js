@@ -19,3 +19,14 @@ $("#sobre").onclick = () => {
   setTimeout(() => { $("#intro").hidden = true; $("#contenido").hidden = false; scrollTo(0, 0); $("#carta").focus(); }, espera);
 };
 $("#fin").onclick = () => { $("#fin").hidden = true; $("#sorpresa").hidden = false; };
+
+// Música de fondo
+const fondo = new Audio("assets/fondo.mp3");
+fondo.loop = true;
+fondo.volume = 0.3;
+const voz = $("#voz");
+
+$("#sobre").addEventListener("click", () => fondo.play().catch(() => {}));
+
+voz.addEventListener("play", () => fondo.pause());
+voz.addEventListener("pause", () => fondo.play().catch(() => {}));
