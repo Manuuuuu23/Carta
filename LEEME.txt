@@ -1,0 +1,8 @@
+CAMBIAR TEXTOS: edita el bloque DATOS al inicio de cada script.js. Los títulos están en index.html.
+FOTOS: ponlas en assets/ como foto1.jpg, foto2.jpg... (minúsculas). Para más, agrega líneas en DATOS.
+AUDIO: assets/cancion.mp3 (universo) y assets/voz.mp3 (carta).
+COLORES: primera línea (:root) de cada styles.css.
+PUBLICAR (gratis): en github.com crea un repositorio público por sitio > Add file > Upload files >
+sube el CONTENIDO de la carpeta (index.html en la raíz) > Settings > Pages >
+Deploy from a branch > main / root > Save. El enlace aparece ahí en unos minutos.
+OJO: lo publicado es público, incluidas fotos y audios.
