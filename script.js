@@ -21,7 +21,7 @@ $("#sobre").onclick = () => {
 $("#fin").onclick = () => { $("#fin").hidden = true; $("#sorpresa").hidden = false; };
 
 // Música de fondo
-const fondo = new Audio("assets/fondo.mp3");
+const fondo = new Audio("assets/fondo2.mp3");
 fondo.loop = true;
 fondo.volume = 0.3;
 const voz = $("#voz");
